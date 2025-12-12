@@ -1,13 +1,19 @@
-<!--          SET-UP INSTRUCTIONS                -->
+SUBJECT - FRONTEND INTERN APPLICATION [KRISH RASTOGI]
+MAIL - rastogikrish2003@gmail.com
+
+RESUME LINK - https://drive.google.com/file/d/1IRwCuNCAMD39jgxSfkAPLatD_FyBbRcd/view?usp=drive_link
+        
+        
+            
+        SET-UP INSTRUCTIONS   
+        
 1. Install Dependencies - npm install
 2. After that run the development server - npm run dev
 3. Then after that open the app in the browser 
- http://localhost:5173/
-
 4. Then create the production build by using - npm run build
 
 
-<!--         TECH STACK USED                          -->
+        TECH STACK USED                         
 
 Core
 
@@ -25,7 +31,7 @@ Deployment
  
 1. Netlify 
 
-<!--  Key Features                        -->
+Key Features                        
 
 1. Pixel-Focused UI
 
@@ -37,13 +43,13 @@ Styled progress indicator
 2. Interactive Quiz 
 3. Smooth Animations
 
-<!--  Assumptions Made                    -->
+Assumptions Made                   
 
 Requires desktop only design.
 Correct answers were not provided.
 Only UI/UX behavior was required.
 
-<!-- Time Spent on the Assignment                                  -->
+Time Spent on the Assignment                                  
 
 Approx  4 to 5 hours 
 
