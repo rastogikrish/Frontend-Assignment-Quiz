@@ -1,6 +1,6 @@
 SUBJECT - FRONTEND INTERN APPLICATION [KRISH RASTOGI]
 MAIL - rastogikrish2003@gmail.com
-NETLIFY LINK - frontend-quiz-assignment.netlify.app
+NETLIFY LINK - https://frontend-quiz-assignment.netlify.app/
 RESUME LINK - https://drive.google.com/file/d/1IRwCuNCAMD39jgxSfkAPLatD_FyBbRcd/view?usp=drive_link
         
 ##SET-UP INSTRUCTIONS##     
